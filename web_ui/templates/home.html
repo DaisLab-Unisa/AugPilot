@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AugPilot - Home</title>
+<meta name="color-scheme" content="light dark">
+</head>
+<body class="home-body">
+{% include '_sitenav.html' %}
+<main class="home" id="main">
+  <header class="h-head">
+    <h1>Where do you want to start?</h1>
+    <p class="lead">AugPilot helps you choose and try data augmentation algorithms, that is, methods that generate new data similar to yours (for example new rows of a rare class in a table), for tables, time series and graphs. Pick the path closest to what you need: you can switch section at any time from the menu.</p>
+  </header>
+
+  <section class="h-block" aria-labelledby="h-paths">
+    <h2 id="h-paths">Two ways to begin</h2>
+    <div class="choices">
+      <a class="choice c-assistant" href="/copilot">
+        <span class="tag">Ask in words</span>
+        <span class="q">AI assistant</span>
+        <p>Describe your problem in a conversation. The assistant recommends datasets and algorithms based on measured results.</p>
+        <p class="ex">Example: "I have few examples of the rare class, what do you suggest?"</p>
+        <span class="go">Open the AI assistant &rarr;</span>
+      </a>
+      <a class="choice c-guided" href="/guided">
+        <span class="tag">Step by step</span>
+        <span class="q">Guided path</span>
+        <p>Six steps, one at a time: goal, data, algorithms, run, results, explanation.</p>
+        <p class="ex">Example: pick a dataset, get recommendations and run an algorithm.</p>
+        <span class="go">Open the Guided path &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="h-block" aria-labelledby="h-content">
+    <h2 id="h-content">What the tool contains</h2>
+    <div class="kinds" id="home-kinds" role="status">
+      <p class="empty">Checking...</p>
+    </div>
+    <p class="h-note">To explore all the algorithms open the <a href="/catalog">Catalog</a>; to see how they perform in the measurements open <a href="/evidence">Benchmarking</a>; to follow runs and machines open the <a href="/control">Control room</a>.</p>
+  </section>
+
+  <section class="h-block" aria-labelledby="h-state">
+    <h2 id="h-state">Status</h2>
+    <div class="state" id="home-state" role="status">Checking...</div>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='site/home.js') }}"></script>
+</body>
+</html>

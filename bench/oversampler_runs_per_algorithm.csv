@@ -1,0 +1,91 @@
+algorithm,prove,ok,nosynth,fail,copy,con_parametri,pct_ok,esito
+sv-isomap-hybrid,36,0,0,36,,0,0,MAGGIORANZA FALLITA
+sv-spy,36,0,0,36,,0,0,MAGGIORANZA FALLITA
+sv-e-smote,36,6,0,30,0.0,5,17,MAGGIORANZA FALLITA
+sv-smmo,36,11,0,25,0.0,0,31,MAGGIORANZA FALLITA
+sv-somo,36,19,0,17,0.11,13,53,maggioranza riuscita (con fallimenti)
+sv-smobd,36,21,0,15,0.0,0,58,maggioranza riuscita (con fallimenti)
+sv-soi-cj,36,26,0,10,0.0,0,72,maggioranza riuscita (con fallimenti)
+sv-ans,36,27,0,9,0.0,0,75,maggioranza riuscita (con fallimenti)
+sv-ipade-id,36,30,6,0,0.0,0,83,maggioranza riuscita (con fallimenti)
+sv-vis-rst,36,30,0,6,0.64,0,83,maggioranza riuscita (con fallimenti)
+sv-smote-rsb,36,31,5,0,0.0,1,86,maggioranza riuscita (con fallimenti)
+sv-amsco,36,33,3,0,0.0,0,92,maggioranza riuscita (con fallimenti)
+sv-borderline-smote1,36,33,0,3,0.0,0,92,maggioranza riuscita (con fallimenti)
+sv-borderline-smote2,36,33,0,3,0.0,0,92,maggioranza riuscita (con fallimenti)
+sv-kerneladasyn,36,33,0,3,0.0,0,92,maggioranza riuscita (con fallimenti)
+sv-nrsboundary-smote,36,33,0,3,0.0,2,92,maggioranza riuscita (con fallimenti)
+sv-sl-graph-smote,36,33,0,3,0.07,0,92,maggioranza riuscita (con fallimenti)
+sv-stefanowski,36,33,0,3,0.95,0,92,maggioranza riuscita (con fallimenti)
+sv-asmobd,36,34,0,2,0.0,2,94,maggioranza riuscita (con fallimenti)
+sv-symprod,36,35,0,1,0.0,2,97,maggioranza riuscita (con fallimenti)
+sv-a-suwo,36,36,0,0,0.59,0,100,tutte riuscite
+sv-adasyn,36,36,0,0,0.0,3,100,tutte riuscite
+sv-adg,36,36,0,0,0.0,7,100,tutte riuscite
+sv-adoms,36,36,0,0,0.0,0,100,tutte riuscite
+sv-ahc,36,36,0,0,0.0,0,100,tutte riuscite
+sv-and-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-assembled-smote,36,36,0,0,0.0,3,100,tutte riuscite
+sv-cbso,36,36,0,0,0.25,0,100,tutte riuscite
+sv-ccr,36,36,0,0,0.0,0,100,tutte riuscite
+sv-ce-smote,36,36,0,0,0.0,8,100,tutte riuscite
+sv-cluster-smote,36,36,0,0,0.03,0,100,tutte riuscite
+sv-cure-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-dbsmote,36,36,0,0,0.48,0,100,tutte riuscite
+sv-de-oversampling,36,36,0,0,0.01,0,100,tutte riuscite
+sv-deago,36,36,0,0,0.0,0,100,tutte riuscite
+sv-distance-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-dsmote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-dsrbf,36,36,0,0,0.01,0,100,tutte riuscite
+sv-edge-det-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-g-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-gasmote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-gaussian-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-gazzah,36,36,0,0,0.0,0,100,tutte riuscite
+sv-ismote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-kmeans-smote,36,36,0,0,0.0,11,100,tutte riuscite
+sv-lee,36,36,0,0,0.0,0,100,tutte riuscite
+sv-lle-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-ln-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-lvq-smote,36,36,0,0,0.03,0,100,tutte riuscite
+sv-mct,36,36,0,0,0.96,0,100,tutte riuscite
+sv-mdo,36,36,0,0,0.08,0,100,tutte riuscite
+sv-mot2ld,36,36,0,0,0.01,0,100,tutte riuscite
+sv-msmote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-msyn,36,36,0,0,0.0,0,100,tutte riuscite
+sv-mwmote,36,36,0,0,0.12,0,100,tutte riuscite
+sv-ndo-sampling,36,36,0,0,0.0,0,100,tutte riuscite
+sv-neater,36,36,0,0,0.0,0,100,tutte riuscite
+sv-nras,36,36,0,0,0.0,3,100,tutte riuscite
+sv-nt-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-oups,36,36,0,0,0.0,0,100,tutte riuscite
+sv-pdfos,36,36,0,0,0.0,0,100,tutte riuscite
+sv-polynom-fit-smote-bus,36,36,0,0,0.0,0,100,tutte riuscite
+sv-polynom-fit-smote-mesh,36,36,0,0,0.03,0,100,tutte riuscite
+sv-polynom-fit-smote-poly,36,36,0,0,0.0,0,100,tutte riuscite
+sv-polynom-fit-smote-star,36,36,0,0,0.0,0,100,tutte riuscite
+sv-prowsyn,36,36,0,0,0.03,0,100,tutte riuscite
+sv-random-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-rose,36,36,0,0,0.0,0,100,tutte riuscite
+sv-rwo-sampling,36,36,0,0,0.0,0,100,tutte riuscite
+sv-safe-level-smote,36,36,0,0,0.1,0,100,tutte riuscite
+sv-sdsmote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-selected-smote,36,36,0,0,0.03,0,100,tutte riuscite
+sv-smote-amsr,36,36,0,0,0.04,0,100,tutte riuscite
+sv-smote-cosine,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-d,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-enn,36,36,0,0,0.0,32,100,tutte riuscite
+sv-smote-frst-2t,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-ipf,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-out,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-pso,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smote-psobat,36,36,0,0,0.39,0,100,tutte riuscite
+sv-smote-tomeklinks,36,36,0,0,0.0,0,100,tutte riuscite
+sv-smotewb,36,36,0,0,0.32,0,100,tutte riuscite
+sv-sn-smote,36,36,0,0,0.01,0,100,tutte riuscite
+sv-sso,36,36,0,0,0.0,0,100,tutte riuscite
+sv-sundo,36,36,0,0,0.0,0,100,tutte riuscite
+sv-supervised-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-svm-balance,36,36,0,0,0.0,0,100,tutte riuscite
+sv-trim-smote,36,36,0,0,0.0,0,100,tutte riuscite
+sv-v-synth,36,36,0,0,0.0,0,100,tutte riuscite

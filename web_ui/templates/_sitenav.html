@@ -1,0 +1,22 @@
+{# Common navigation bar. Uses site_nav (injected by app.py) and request.path to highlight the current page. #}
+<link rel="stylesheet" href="{{ url_for('static', filename='site/site.css') }}">
+{% include '_assistant_off.html' %}
+<nav class="sitenav" aria-label="Main navigation">
+  <a class="sn-brand" href="/">AugPilot</a>
+  <ul>
+    {% for it in site_nav %}
+    <li>{% if it.available %}<a class="sn-link" href="{{ it.path }}" {% if request.path == it.path or (it.path != '/' and request.path.startswith(it.path ~ '/')) %}aria-current="page"{% endif %}>{{ it.label }}</a>
+      {% else %}<span class="sn-link off" title="Unavailable: {{ it.error or 'module missing' }}">{{ it.label }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  <span class="sn-sp"></span>
+  <ul class="sn-more">
+    {% for it in site_nav_more %}
+    <li>{% if it.available %}<a class="sn-link" href="{{ it.path }}" {% if request.path == it.path %}aria-current="page"{% endif %}>{{ it.label }}</a>
+      {% else %}<span class="sn-link off" title="Unavailable: {{ it.error or 'module missing' }}">{{ it.label }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</nav>
+<script src="{{ url_for('static', filename='site/theme.js') }}" defer></script>
+<script src="{{ url_for('static', filename='site/i18n.js') }}" defer></script>
+<script src="{{ url_for('static', filename='site/tour.js') }}" defer></script>

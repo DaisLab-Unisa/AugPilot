@@ -1,0 +1,93 @@
+{
+ "_doc": "Citations that override the paper/code fields of the catalogue (assistant/catalog.py, get_catalog). Each one was checked on Crossref, OpenAlex, arXiv, the publisher page or the repository; '-' means no source was found.",
+ "algorithms": {
+  "smote-cdnn": {
+   "paper": "Alex X. Wang, Stefanka S. Chukova, Binh P. Nguyen, \"Synthetic minority oversampling using edited displacement-based k-nearest neighbors\", Applied Soft Computing 148, 110895, 2023. https://doi.org/10.1016/j.asoc.2023.110895",
+   "code": "https://github.com/coksvictoria/SMOTE-CDNN"
+  },
+  "castgan": {
+   "paper": "Abdallah Alshantti, Damiano Varagnolo, Adil Rasheed, Aria Rahmati, Frank Westad, \"CasTGAN: Cascaded Generative Adversarial Network for Realistic Tabular Data Synthesis\", IEEE Access 12:13213-13232, 2024. https://doi.org/10.1109/ACCESS.2024.3356913",
+   "code": "https://github.com/abedshantti/CasTGAN"
+  },
+  "prefair": {
+   "paper": "David Pujol, Amir Gilad, Ashwin Machanavajjhala, \"PreFair: Privately Generating Justifiably Fair Synthetic Data\", PVLDB 16(6):1573-1586, 2023. https://doi.org/10.14778/3583140.3583168",
+   "code": "https://github.com/David-Pujol/Prefair"
+  },
+  "ctabgan": {
+   "paper": "Zilong Zhao, Aditya Kunar, Robert Birke, Lydia Y. Chen, \"CTAB-GAN: Effective Table Data Synthesizing\", Proceedings of the 13th Asian Conference on Machine Learning (ACML), PMLR 157:97-112, 2021. https://proceedings.mlr.press/v157/zhao21a.html",
+   "code": "https://github.com/Team-TUD/CTAB-GAN"
+  },
+  "tvae": {
+   "paper": "Lei Xu, Maria Skoularidou, Alfredo Cuesta-Infante, Kalyan Veeramachaneni, \"Modeling Tabular data using Conditional GAN\", Advances in Neural Information Processing Systems 32 (NeurIPS 2019). https://proceedings.neurips.cc/paper/2019/hash/254ed7d2de3b23ab10936522dd547b78-Abstract.html",
+   "code": "https://github.com/sdv-dev/CTGAN"
+  },
+  "syrfd": {
+   "paper": "-",
+   "code": "-"
+  },
+  "sv-smote-amsr": {
+   "paper": "-",
+   "code": "https://github.com/analyticalmindsltd/smote_variants"
+  },
+  "gx-bayesnet": {
+   "paper": "Ankur Ankan, Abinash Panda, \"pgmpy: Probabilistic Graphical Models using Python\", Proceedings of the 14th Python in Science Conference (SciPy 2015), pp. 6-11. https://doi.org/10.25080/majora-7b98e3ed-001",
+   "code": "https://github.com/pgmpy/pgmpy"
+  },
+  "pca": {
+   "paper": "I. T. Jolliffe, \"Principal Component Analysis\", Springer Series in Statistics, Springer-Verlag, 2002. https://doi.org/10.1007/b98835",
+   "code": "-"
+  },
+  "slice_shuffle": {
+   "paper": "-",
+   "code": "-"
+  },
+  "tsaug-convolve": {
+   "paper": "-",
+   "code": "https://github.com/arundo/tsaug"
+  },
+  "tsaug-drift": {
+   "paper": "-",
+   "code": "https://github.com/arundo/tsaug"
+  },
+  "tsaug-dropout": {
+   "paper": "-",
+   "code": "https://github.com/arundo/tsaug"
+  },
+  "tsaug-quantize": {
+   "paper": "-",
+   "code": "https://github.com/arundo/tsaug"
+  },
+  "gl_edgeswap": {
+   "paper": "Sergei Maslov, Kim Sneppen, \"Specificity and Stability in Topology of Protein Networks\", Science 296:910-913, 2002. https://doi.org/10.1126/science.1065103",
+   "code": "https://github.com/networkx/networkx"
+  },
+  "nl_edgeswap": {
+   "paper": "Sergei Maslov, Kim Sneppen, \"Specificity and Stability in Topology of Protein Networks\", Science 296:910-913, 2002. https://doi.org/10.1126/science.1065103",
+   "code": "https://github.com/networkx/networkx"
+  },
+  "gl_rwedgeadd": {
+   "paper": "-",
+   "code": "https://github.com/EdisonLeeeee/Mooon"
+  },
+  "nl_rwedgeadd": {
+   "paper": "-",
+   "code": "https://github.com/EdisonLeeeee/Mooon"
+  },
+  "nl_egosample": {
+   "paper": "-",
+   "code": "https://github.com/pyg-team/pytorch_geometric"
+  },
+  "nl_markov": {
+   "paper": "Francois Fouss, Kevin Francoisse, Luh Yen, Alain Pirotte, Marco Saerens, \"An experimental investigation of kernels on graphs for collaborative recommendation and semisupervised classification\", Neural Networks 31:53-72, 2012. https://doi.org/10.1016/j.neunet.2012.03.001",
+   "code": "https://github.com/PyGCL/PyGCL"
+  },
+  "nl_guided_perturb": {
+   "paper": "-",
+   "code": "-"
+  },
+  "ros_graph": {
+   "paper": "-",
+   "code": "-"
+  }
+ }
+}

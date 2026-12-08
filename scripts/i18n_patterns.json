@@ -1,0 +1,18 @@
+[
+ "Step {0}: {1}",
+ "Step {0}: {1} (completed)",
+ "{0} selected of {1}",
+ "{0} of {1} algorithms",
+ "Where we are: Step {0} of 6 ({1}); modality {2}.",
+ "Oversampling method {0} of the smote_variants library. Reference: {1}",
+ "{0} of {1} runs (first 400 shown). Tabular shows only the most recent CSV.",
+ "{0} of {1} runs. Tabular shows only the most recent CSV.",
+ "Profile {0}: Utility {1}, Fidelity {2}, Diversity {3}, Privacy {4}, Speed {5}. Axes with no measurements on a dataset are dropped and the weights renormalized.",
+ "Select {0}",
+ "Source: script ({0}); class column = last column as in algorithms_runner.py",
+ "{0} selected",
+ "{0} algorithms available, {1} datasets you can try (the benchmark measurements cover only part of them)",
+ "{0} algorithms available. No dataset of this type is on this computer yet: the benchmark measurements are in Benchmarking.",
+ "{0} rows x {1} columns",
+ "{0} rows - {1} columns - {2} KB"
+]

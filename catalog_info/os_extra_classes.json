@@ -1,0 +1,251 @@
+{
+ "source": "bench/scouting/T1_probe_report.md (probe of 2026-11-25 on server5002) and bench/scouting/scouting_oversampling.md",
+ "excluded": [
+  {
+   "key": "ov-borderline-simplicial-smote",
+   "reason": "repository code with a defect at smote.py line 320 and a crash when no borderline point exists (iris0): NO-GO as distributed"
+  }
+ ],
+ "count": 12,
+ "algorithms": [
+  {
+   "key": "ov-svmsmote",
+   "class": "SVMSMOTE",
+   "reference": {
+    "title": "Borderline over-sampling for imbalanced data classification",
+    "author": "H. M. Nguyen, E. W. Cooper, K. Kamei",
+    "year": "2009",
+    "journal": "International Journal of Knowledge Engineering and Soft Data Paradigms 3(1), 4-21"
+   },
+   "categories": [
+    "extensive",
+    "borderline",
+    "svm"
+   ],
+   "package": "imbalanced-learn 0.14.2",
+   "source": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+   "license": "MIT",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-geometric-smote",
+   "class": "GeometricSMOTE",
+   "reference": {
+    "title": "Geometric SMOTE a geometrically enhanced drop-in replacement for SMOTE",
+    "author": "G. Douzas, F. Bacao",
+    "year": "2019",
+    "journal": "Information Sciences, DOI 10.1016/j.ins.2019.06.007"
+   },
+   "categories": [
+    "extensive",
+    "geometric"
+   ],
+   "package": "imbalanced-learn-extra 0.2.10",
+   "source": "https://github.com/georgedouzas/imbalanced-learn-extra",
+   "license": "Apache-2.0 (LICENSE file; the package metadata says MIT)",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-g-somo",
+   "class": "GeometricSOMO (G-SOMO)",
+   "reference": {
+    "title": "G-SOMO: An oversampling approach based on self-organized maps and geometric SMOTE",
+    "author": "G. Douzas, R. Rauch, F. Bacao",
+    "year": "2021",
+    "journal": "Expert Systems with Applications, DOI 10.1016/j.eswa.2021.115230"
+   },
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "geometric",
+    "self_organizing_map"
+   ],
+   "package": "imbalanced-learn-extra 0.2.10",
+   "source": "https://github.com/georgedouzas/imbalanced-learn-extra",
+   "license": "Apache-2.0 (LICENSE file; the package metadata says MIT)",
+   "optional_deps": [
+    "MiniSom"
+   ]
+  },
+  {
+   "key": "ov-mgs",
+   "class": "MGS (Multivariate Gaussian SMOTE)",
+   "reference": {
+    "title": "Do we need rebalancing strategies? A theoretical and empirical study around SMOTE and its variants",
+    "author": "A. Sakho, E. Malherbe, E. Scornet",
+    "year": "2024",
+    "journal": "arXiv:2402.03819 (venue not verified: the authors' repository says AISTATS 2026)"
+   },
+   "categories": [
+    "extensive",
+    "gaussian"
+   ],
+   "package": "mgs-grf 0.1.0",
+   "source": "https://github.com/artefactory/mgs-grf",
+   "license": "MIT",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-knnor",
+   "class": "KNNOR",
+   "reference": {
+    "title": "KNNOR: An oversampling technique for imbalanced datasets",
+    "author": "A. Islam, S. B. Belhaouari, A. U. Rehman, H. Bensmail",
+    "year": "2022",
+    "journal": "Applied Soft Computing, DOI 10.1016/j.asoc.2021.108288"
+   },
+   "categories": [
+    "extensive",
+    "noise_removal",
+    "density_based"
+   ],
+   "package": "knnor 0.1.4",
+   "source": "https://github.com/ashhadulislam/augmentdatalib_source",
+   "license": "MIT",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-loras",
+   "class": "LoRAS",
+   "reference": {
+    "title": "LoRAS: an oversampling approach for imbalanced datasets",
+    "author": "S. Bej, N. Davtyan, M. Wolfien, M. Nassar, O. Wolkenhauer",
+    "year": "2021",
+    "journal": "Machine Learning 110, DOI 10.1007/s10994-020-05913-4"
+   },
+   "categories": [
+    "extensive",
+    "manifold",
+    "local_convex"
+   ],
+   "package": "pyloras 0.1.0b6 (third-party port by zoj613, not the authors' code)",
+   "source": "https://github.com/zoj613/pyloras",
+   "license": "BSD-3-Clause",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-prowras",
+   "class": "ProWRAS",
+   "reference": {
+    "title": "A multi-schematic classifier-independent oversampling approach for imbalanced datasets",
+    "author": "S. Bej, K. Schultz, P. Srivastava, M. Wolfien, O. Wolkenhauer",
+    "year": "2021",
+    "journal": "arXiv:2107.07349"
+   },
+   "categories": [
+    "extensive",
+    "weighted",
+    "local_convex"
+   ],
+   "package": "pyloras 0.1.0b6 (third-party port by zoj613, not the authors' code)",
+   "source": "https://github.com/zoj613/pyloras",
+   "license": "BSD-3-Clause",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-simplicial-smote",
+   "class": "Simplicial SMOTE",
+   "reference": {
+    "title": "Simplicial SMOTE: Oversampling Solution to the Imbalanced Learning Problem",
+    "author": "O. Kachan, A. Savchenko, G. Gusev",
+    "year": "2025",
+    "journal": "KDD 2025, arXiv:2503.03418"
+   },
+   "categories": [
+    "extensive",
+    "topological",
+    "simplicial_complex"
+   ],
+   "package": "authors' repository oleg-kachan/simplicial-smote-kdd2025 (commit 67a4d7f), in Algorithms/",
+   "source": "https://github.com/oleg-kachan/simplicial-smote-kdd2025",
+   "license": "MIT",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-taei-ae",
+   "class": "TAEI latent-space oversampler (autoencoder)",
+   "reference": {
+    "title": "Synthesising Multi-Modal Minority Samples for Tabular Data",
+    "author": "S. Darabi, Y. Elor",
+    "year": "2021",
+    "journal": "arXiv:2105.08204"
+   },
+   "categories": [
+    "extensive",
+    "latent_space",
+    "autoencoder",
+    "neural"
+   ],
+   "package": "sagemaker-scikit-learn-extension 2.5.0 (module contrib.taei)",
+   "source": "https://github.com/aws/sagemaker-scikit-learn-extension",
+   "license": "Apache-2.0",
+   "optional_deps": [
+    "torch"
+   ]
+  },
+  {
+   "key": "ov-taei-vae",
+   "class": "TAEI latent-space oversampler (variational autoencoder)",
+   "reference": {
+    "title": "Synthesising Multi-Modal Minority Samples for Tabular Data",
+    "author": "S. Darabi, Y. Elor",
+    "year": "2021",
+    "journal": "arXiv:2105.08204"
+   },
+   "categories": [
+    "extensive",
+    "latent_space",
+    "variational_autoencoder",
+    "neural"
+   ],
+   "package": "sagemaker-scikit-learn-extension 2.5.0 (module contrib.taei)",
+   "source": "https://github.com/aws/sagemaker-scikit-learn-extension",
+   "license": "Apache-2.0",
+   "optional_deps": [
+    "torch"
+   ]
+  },
+  {
+   "key": "ov-dto-smote",
+   "class": "DTO-SMOTE",
+   "reference": {
+    "title": "DTO-SMOTE: Delaunay Tessellation Oversampling for Imbalanced Data Sets",
+    "author": "A. M. de Carvalho, R. C. Prati",
+    "year": "2020",
+    "journal": "Information 11(12):557, DOI 10.3390/info11120557"
+   },
+   "categories": [
+    "extensive",
+    "geometric",
+    "delaunay"
+   ],
+   "package": "dtosmote 1.0.3",
+   "source": "https://github.com/carvalhoamc/DTO-SMOTE",
+   "license": "MIT in the code header and on PyPI; BSD-3-Clause in the repository LICENSE file; no licence file in the package",
+   "optional_deps": []
+  },
+  {
+   "key": "ov-leo-cvae",
+   "class": "LEO-CVAE",
+   "reference": {
+    "title": "Uncertainty-Aware Generative Oversampling Using an Entropy-Guided Conditional Variational Autoencoder",
+    "author": "A. Zare et al.",
+    "year": "2025",
+    "journal": "arXiv:2509.25334"
+   },
+   "categories": [
+    "extensive",
+    "generative",
+    "variational_autoencoder",
+    "neural"
+   ],
+   "package": "authors' repository Amirhossein-Zare/LEO-CVAE (commit 8e54fc3), in Algorithms/",
+   "source": "https://github.com/Amirhossein-Zare/LEO-CVAE",
+   "license": "MIT",
+   "optional_deps": [
+    "torch",
+    "matplotlib"
+   ]
+  }
+ ]
+}

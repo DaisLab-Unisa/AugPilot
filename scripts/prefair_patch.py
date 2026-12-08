@@ -1,0 +1,11 @@
+"""Prepare (or fix) the working copy of DataSynthesizer used by PreFair: tmp/prefair_ds.
+Applies the fix for pandas 2 (DataFrame.append -> concat). Usage: envs/tabular python scripts/prefair_patch.py"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import algorithms_runner as ar  # noqa: E402
+
+w = ar._prefair_build_datasynthesizer()
+s = (w / "DataSynthesizer" / "lib" / "PrivBayes.py").read_text(encoding="utf-8")
+print("PATCH", "full_space.append(" not in s)

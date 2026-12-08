@@ -1,0 +1,2522 @@
+{
+ "source": "https://github.com/analyticalmindsltd/smote_variants (MIT)",
+ "excluded": [
+  "E_SMOTE",
+  "ISOMAP_Hybrid",
+  "SMMO",
+  "SMOTE",
+  "SPY"
+ ],
+ "count": 86,
+ "algorithms": [
+  {
+   "key": "sv-a-suwo",
+   "class": "A_SUWO",
+   "file": "_a_suwo.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "density_based",
+    "noise_removal",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Adaptive semi-unsupervised weighted oversampling (A-SUWO) for imbalanced datasets",
+    "author": "Iman Nekooeimehr and Susana K. Lai-Yuen",
+    "year": "2016",
+    "journal": "Expert Systems with Applications"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_clus_maj": 7,
+    "c_thres": 0.8,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-adasyn",
+   "class": "ADASYN",
+   "file": "_adasyn.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "extensive",
+    "borderline",
+    "density_based",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "ADASYN: adaptive synthetic sampling approach for imbalanced learning",
+    "author": "He, H. and Bai, Y. and Garcia, E. A. and Li, S.",
+    "year": "2008",
+    "booktitle": "Proceedings of IJCNN"
+   },
+   "params": {
+    "n_neighbors": 5,
+    "beta": 1.0,
+    "d_th": 0.9,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null,
+    "proportion": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-adg",
+   "class": "ADG",
+   "file": "_adg.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering"
+   ],
+   "reference": {
+    "title": "A Novel Minority Cloning Technique for Cost-Sensitive Learning",
+    "author": "Pourhabib, A. and Mallick, Bani K. and Ding, Yu",
+    "year": "2015",
+    "journal": "Journal of Machine Learning Research"
+   },
+   "params": {
+    "proportion": 1.0,
+    "kernel": "inner",
+    "lam": 1.0,
+    "mu": 1.0,
+    "k": 12,
+    "gamma": 1.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-adoms",
+   "class": "ADOMS",
+   "file": "_adoms.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "dim_reduction",
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "The generation mechanism of synthetic minority class examples",
+    "author": "Tang, S. and Chen, S.",
+    "year": "2008",
+    "booktitle": "2008 International Conference on Information Technology and Applications in Biomedicine"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ahc",
+   "class": "AHC",
+   "file": "_ahc.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "uses_clustering",
+    "application"
+   ],
+   "reference": {
+    "title": "Learning from imbalanced data in surveillance of nosocomial infection",
+    "author": "Gilles Cohen and Mélanie Hilario and Hugo Sax and Stéphane Hugonnet and Antoine Geissbuhler",
+    "year": "2006",
+    "journal": "Artificial Intelligence in Medicine"
+   },
+   "params": {
+    "strategy": "min",
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-amsco",
+   "class": "AMSCO",
+   "file": "_amsco.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "memetic",
+    "uses_classifier",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Adaptive multi-objective swarm fusion for imbalanced data classification",
+    "author": "Jinyan Li and Simon Fong and Raymond K. Wong and Victor W. Chu",
+    "year": "2018",
+    "journal": "Information Fusion"
+   },
+   "params": {
+    "n_pop": 5,
+    "n_iter": 12,
+    "omega": 0.1,
+    "r1": 0.1,
+    "r2": 0.1,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "classifier": [
+     "sklearn.tree",
+     "DecisionTreeClassifier",
+     {
+      "random_state": 2
+     }
+    ],
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-and-smote",
+   "class": "AND_SMOTE",
+   "file": "_and_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Automatic Determination of Neighborhood Size in SMOTE",
+    "author": "Yun, Jaesub and Ha, Jihyun and Lee, Jong-Seok",
+    "year": "2016",
+    "booktitle": "Proceedings of the 10th International Conference on Ubiquitous Information Management and Communication"
+   },
+   "params": {
+    "proportion": 1.0,
+    "K": 15,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ans",
+   "class": "ANS",
+   "file": "_ans.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "density_based",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Adaptive neighbor synthetic minority OverSamplingSimplexSimplex technique under 1NN outcast handling",
+    "author": "Siriseriwan, W and Sinapiromsaran, Krung",
+    "year": "2017",
+    "booktitle": "Songklanakarin Journal of Science and Technology"
+   },
+   "params": {
+    "proportion": 1.0,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-asmobd",
+   "class": "ASMOBD",
+   "file": "_asmobd.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "noise_removal",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Applying adaptive over-sampling technique based on data density and cost-sensitive SVM to imbalanced learning",
+    "author": "Senzhang Wang and Zhoujun Li and Wenhan Chao and Qinghua Cao",
+    "year": "2012",
+    "booktitle": "The 2012 International Joint Conference on Neural Networks (IJCNN)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "min_samples": 3,
+    "eps": 0.8,
+    "eta": 0.5,
+    "T_12": [
+     1.0,
+     1.0
+    ],
+    "t_12": [
+     4.0,
+     4.0
+    ],
+    "a": 0.05,
+    "smoothing": "linear",
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-assembled-smote",
+   "class": "Assembled_SMOTE",
+   "file": "_assembled_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "borderline",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A quasi-linear SVM combined with assembled SMOTE for imbalanced data classification",
+    "author": "Zhou, B. and Yang, C. and Guo, H. and Hu, J.",
+    "year": "2013",
+    "booktitle": "The 2013 International Joint Conference on Neural Networks (IJCNN)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "pop": 2,
+    "thres": 0.3,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-borderline-smote1",
+   "class": "Borderline_SMOTE1",
+   "file": "_borderline_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "extensive",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning",
+    "author": "Han, Hui and Wang, Wen-Yuan and Mao, Bing-Huan",
+    "year": "2005",
+    "booktitle": "Advances in Intelligent Computing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "k_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-borderline-smote2",
+   "class": "Borderline_SMOTE2",
+   "file": "_borderline_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "extensive",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning",
+    "author": "Han, Hui and Wang, Wen-Yuan and Mao, Bing-Huan",
+    "year": "2005",
+    "booktitle": "Advances in Intelligent Computing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "k_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-cbso",
+   "class": "CBSO",
+   "file": "_cbso.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "uses_clustering",
+    "density_based",
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Novel Synthetic Minority Oversampling Technique for Imbalanced Data Set Learning",
+    "author": "Barua, Sukarna and Islam, Md. Monirul and Murase, Kazuyuki",
+    "year": "2011",
+    "booktitle": "Neural Information Processing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "C_p": 1.3,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ccr",
+   "class": "CCR",
+   "file": "_ccr.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "CCR: A combined cleaning and resampling algorithm for imbalanced data classification",
+    "author": "Koziarski, Michał and Wozniak, Michal",
+    "year": "2017",
+    "journal": "International Journal of Applied Mathematics and Computer Science"
+   },
+   "params": {
+    "proportion": 1.0,
+    "energy": 1.0,
+    "scaling": 0.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ce-smote",
+   "class": "CE_SMOTE",
+   "file": "_ce_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "borderline",
+    "uses_clustering",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A New Over-Sampling Method Based on Cluster Ensembles",
+    "author": "Chen, S. and Guo, G. and Chen, L.",
+    "year": "2010",
+    "booktitle": "2010 IEEE 24th International Conference on Advanced Information Networking and Applications Workshops"
+   },
+   "params": {
+    "proportion": 1.0,
+    "h": 10,
+    "k": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "alpha": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-cluster-smote",
+   "class": "cluster_SMOTE",
+   "file": "_cluster_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Combating imbalance in network intrusion datasets",
+    "author": "Cieslak, D. A. and Chawla, N. V. and Striegel, A.",
+    "year": "2006",
+    "booktitle": "2006 IEEE International Conference on Granular Computing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 3,
+    "nn_params": null,
+    "ss_params": null,
+    "n_clusters": 3,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-cure-smote",
+   "class": "CURE_SMOTE",
+   "file": "_cure_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering"
+   ],
+   "reference": {
+    "title": "CURE-SMOTE algorithm and hybrid algorithm for feature selection and parameter optimization based on random forests",
+    "author": "Ma, Li and Fan, Suohai",
+    "year": "2017",
+    "journal": "BMC Bioinformatics"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_clusters": 5,
+    "noise_th": 2,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-dbsmote",
+   "class": "DBSMOTE",
+   "file": "_dbsmote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "noise_removal",
+    "uses_clustering",
+    "density_based",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "DBSMOTE: Density-Based Synthetic Minority Over-sampling TEchnique",
+    "author": "Bunkhumpornpat, Chumphol and Sinapiromsaran, Krung and Lursinsap, Chidchanok",
+    "year": "2012",
+    "journal": "Applied Intelligence"
+   },
+   "params": {
+    "proportion": 1.0,
+    "eps": 0.8,
+    "min_samples": 3,
+    "db_iter_limit": 3,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-de-oversampling",
+   "class": "DE_oversampling",
+   "file": "_de_oversampling.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Novel Differential Evolution-Clustering Hybrid Resampling Algorithm on Imbalanced Datasets",
+    "author": "Chen, L. and Cai, Z. and Chen, L. and Gu, Q.",
+    "year": "2010",
+    "booktitle": "2010 Third International Conference on Knowledge Discovery and Data Mining"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "crossover_rate": 0.5,
+    "similarity_threshold": 0.5,
+    "n_clusters": 30,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-deago",
+   "class": "DEAGO",
+   "file": "_deago.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "density_estimation",
+    "application",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Synthetic Oversampling for Advanced Radioactive Threat Detection",
+    "author": "Bellinger, C. and Japkowicz, N. and Drummond, C.",
+    "year": "2015",
+    "booktitle": "2015 IEEE 14th International Conference on Machine Learning and Applications (ICMLA)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "e": 100,
+    "h": 0.3,
+    "sigma": 0.1,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": [
+    "tensorflow"
+   ]
+  },
+  {
+   "key": "sv-distance-smote",
+   "class": "distance_SMOTE",
+   "file": "_distance_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A distance-based over-sampling method for learning from imbalanced data sets",
+    "author": "de la Calleja, J. and Fuentes, O.",
+    "year": "2007",
+    "booktitle": "Proceedings of the Twentieth International Florida Artificial Intelligence"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-dsmote",
+   "class": "DSMOTE",
+   "file": "_dsmote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Diversity and separable metrics in over-sampling technique for imbalanced data classification",
+    "author": "Mahmoudi, S. and Moradi, P. and Akhlaghian, F. and Moradi, R.",
+    "year": "2014",
+    "booktitle": "2014 4th International Conference on Computer and Knowledge Engineering (ICCKE)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "rate": 0.1,
+    "n_step": 50,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-dsrbf",
+   "class": "DSRBF",
+   "file": "_dsrbf.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "uses_classifier",
+    "sample_ordinary",
+    "memetic",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A dynamic over-sampling procedure based on sensitivity for multi-class problems",
+    "author": "Francisco Fernández-Navarro and César Hervás-Martínez and Pedro Antonio Gutiérrez",
+    "year": "2011",
+    "journal": "Pattern Recognition"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "hidden_range": [
+     4,
+     10
+    ],
+    "i_b": 2,
+    "o_b": 2,
+    "n_pop": 100,
+    "n_init_pop": 1000,
+    "n_iter": 40,
+    "n_sampling_epoch": 5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-edge-det-smote",
+   "class": "Edge_Det_SMOTE",
+   "file": "_edge_det_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "density_based",
+    "borderline",
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Weight decision algorithm for oversampling technique on class-imbalanced learning",
+    "author": "Kang, Y. and Won, S.",
+    "year": "2010",
+    "booktitle": "ICCAS 2010"
+   },
+   "params": {
+    "proportion": 1.0,
+    "k": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-g-smote",
+   "class": "G_SMOTE",
+   "file": "_g_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Handling Imbalanced Datasets by Partially Guided Hybrid Sampling for Pattern Recognition",
+    "author": "Sandhan, T. and Choi, J. Y.",
+    "year": "2014",
+    "booktitle": "2014 22nd International Conference on Pattern Recognition"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "method": "linear",
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-gasmote",
+   "class": "GASMOTE",
+   "file": "_gasmote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "memetic",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Novel Algorithm for Imbalance Data Classification Based on Genetic Algorithm Improved SMOTE",
+    "author": "Jiang, Kun and Lu, Jing and Xia, Kuiliang",
+    "year": "2016",
+    "journal": "Arabian Journal for Science and Engineering"
+   },
+   "params": {
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "maxn": 7,
+    "n_pop": 10,
+    "popl3": 5,
+    "pm": 0.3,
+    "pr": 0.2,
+    "Ge": 10,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-gaussian-smote",
+   "class": "Gaussian_SMOTE",
+   "file": "_gaussian_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Gaussian-Based SMOTE Algorithm for Solving Skewed Class Distributions",
+    "author": "Hansoo Lee and Jonggeun Kim and Sungshin Kim",
+    "year": "2017",
+    "journal": "Int. J. Fuzzy Logic and Intelligent Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "sigma": 1.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-polynom-fit-smote-star",
+   "class": "polynom_fit_SMOTE_star",
+   "file": "_polynom_fit_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "New Oversampling Approaches Based on Polynomial Fitting for Imbalanced Data Sets",
+    "author": "Gazzah, S. and Amara, N. E. B.",
+    "year": "2008",
+    "booktitle": "2008 The Eighth IAPR International Workshop on Document Analysis Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-polynom-fit-smote-bus",
+   "class": "polynom_fit_SMOTE_bus",
+   "file": "_polynom_fit_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "New Oversampling Approaches Based on Polynomial Fitting for Imbalanced Data Sets",
+    "author": "Gazzah, S. and Amara, N. E. B.",
+    "year": "2008",
+    "booktitle": "2008 The Eighth IAPR International Workshop on Document Analysis Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-polynom-fit-smote-poly",
+   "class": "polynom_fit_SMOTE_poly",
+   "file": "_polynom_fit_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "New Oversampling Approaches Based on Polynomial Fitting for Imbalanced Data Sets",
+    "author": "Gazzah, S. and Amara, N. E. B.",
+    "year": "2008",
+    "booktitle": "2008 The Eighth IAPR International Workshop on Document Analysis Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "order": 2,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-polynom-fit-smote-mesh",
+   "class": "polynom_fit_SMOTE_mesh",
+   "file": "_polynom_fit_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "New Oversampling Approaches Based on Polynomial Fitting for Imbalanced Data Sets",
+    "author": "Gazzah, S. and Amara, N. E. B.",
+    "year": "2008",
+    "booktitle": "2008 The Eighth IAPR International Workshop on Document Analysis Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "ss_params": null,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-gazzah",
+   "class": "Gazzah",
+   "file": "_gazzah.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "dim_reduction",
+    "changes_majority"
+   ],
+   "reference": {
+    "title": "A hybrid sampling method for imbalanced data",
+    "author": "Gazzah, S. and Hechkel, A. and Essoukri Ben Amara, N.",
+    "year": "2015",
+    "booktitle": "2015 IEEE 12th International Multi-Conference on Systems, Signals Devices (SSD15)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_components": 2,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ipade-id",
+   "class": "IPADE_ID",
+   "file": "_ipade_id.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "memetic",
+    "uses_classifier"
+   ],
+   "reference": {
+    "title": "Addressing imbalanced classification with instance generation techniques: IPADE-ID",
+    "author": "Victoria López and Isaac Triguero and Cristóbal J. Carmona and Salvador García and Francisco Herrera",
+    "year": "2014",
+    "journal": "Neurocomputing"
+   },
+   "params": {
+    "F": 0.1,
+    "G": 0.1,
+    "OT": 20,
+    "max_it": 40,
+    "dt_classifier": [
+     "sklearn.tree",
+     "DecisionTreeClassifier",
+     {
+      "random_state": 2
+     }
+    ],
+    "base_classifier": [
+     "sklearn.tree",
+     "DecisionTreeClassifier",
+     {
+      "random_state": 2
+     }
+    ],
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ismote",
+   "class": "ISMOTE",
+   "file": "_ismote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A New Combination Sampling Method for Imbalanced Data",
+    "author": "Li, Hu and Zou, Peng and Wang, Xiang and Xia, Rongze",
+    "year": "2013",
+    "booktitle": "Proceedings of 2013 Chinese Intelligent Automation Conference"
+   },
+   "params": {
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "minority_weight": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-kerneladasyn",
+   "class": "KernelADASYN",
+   "file": "_kerneladasyn.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "density_estimation",
+    "extensive",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "KernelADASYN: Kernel based adaptive synthetic data generation for imbalanced learning",
+    "author": "Tang, B. and He, H.",
+    "year": "2015",
+    "booktitle": "2015 IEEE Congress on Evolutionary Computation (CEC)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "k": 5,
+    "nn_params": null,
+    "h": 1.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-kmeans-smote",
+   "class": "kmeans_SMOTE",
+   "file": "_kmeans_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Improving imbalanced learning through a heuristic oversampling method based on k-means and SMOTE",
+    "author": "Georgios Douzas and Fernando Bacao and Felix Last",
+    "year": "2018",
+    "journal": "Information Sciences"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_clusters": 10,
+    "irt": 2.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-lee",
+   "class": "Lee",
+   "file": "_lee.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "An Over-sampling Technique with Rejection for Imbalanced Class Learning",
+    "author": "Lee, Jaedong and Kim, Noo-ri and Lee, Jee-Hyong",
+    "year": "2015",
+    "booktitle": "Proceedings of the 9th International Conference on Ubiquitous Information Management and Communication"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "rejection_level": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-lle-smote",
+   "class": "LLE_SMOTE",
+   "file": "_lle_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "dim_reduction",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Classification of Imbalanced Data by Using the SMOTE Algorithm and Locally Linear Embedding",
+    "author": "Wang, J. and Xu, M. and Wang, H. and Zhang, J.",
+    "year": "2006",
+    "booktitle": "2006 8th international Conference on Signal Processing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "n_components": 2,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ln-smote",
+   "class": "LN_SMOTE",
+   "file": "_ln_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Local neighbourhood extension of SMOTE for mining imbalanced data",
+    "author": "Maciejewski, T. and Stefanowski, J.",
+    "year": "2011",
+    "booktitle": "2011 IEEE Symposium on Computational Intelligence and Data Mining (CIDM)"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-lvq-smote",
+   "class": "LVQ_SMOTE",
+   "file": "_lvq_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "application"
+   ],
+   "reference": {
+    "title": "LVQ-SMOTE – Learning Vector Quantization based Synthetic Minority Over–sampling Technique for biomedical data",
+    "author": "Munehiro Nakamura and Yusuke Kajiwara and Atsushi Otsuka and Haruhiko Kimura",
+    "year": "2013",
+    "booktitle": "BioData Mining"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_clusters": 10,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-mct",
+   "class": "MCT",
+   "file": "_mct.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_copy"
+   ],
+   "reference": {
+    "title": "A Novel Minority Cloning Technique for Cost-Sensitive Learning",
+    "author": "Jiang, Liangxiao and Qiu, Chen and Li, Chaoqun",
+    "year": "2015",
+    "booktitle": "International Journal of Pattern Recognition and Artificial Intelligence"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-mdo",
+   "class": "MDO",
+   "file": "_mdo.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "dim_reduction",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "To Combat Multi-Class Imbalanced Problems by Means of Over-Sampling Techniques",
+    "author": "Abdi, L. and Hashemi, S.",
+    "year": "2016",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering"
+   },
+   "params": {
+    "proportion": 1.0,
+    "K2": 5,
+    "K1_frac": 0.5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-mot2ld",
+   "class": "MOT2LD",
+   "file": "_mot2ld.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "uses_clustering",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Synthetic Minority Oversampling Method Based on Local Densities in Low-Dimensional Space for Imbalanced Learning",
+    "author": "Xie, Zhipeng and Jiang, Liyang and Ye, Tengju and Li, Xiaoli",
+    "year": "2015",
+    "booktitle": "Database Systems for Advanced Applications"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_components": 2,
+    "k": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "d_cut": "auto",
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-msyn",
+   "class": "MSYN",
+   "file": "_msyn.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Margin-Based Over-Sampling Method for Learning from Imbalanced Datasets",
+    "author": "Fan, Xiannian and Tang, Ke and Weise, Thomas",
+    "year": "2011",
+    "booktitle": "Advances in Knowledge Discovery and Data Mining"
+   },
+   "params": {
+    "pressure": 1.5,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null,
+    "proportion": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-mwmote",
+   "class": "MWMOTE",
+   "file": "_mwmote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "MWMOTE--Majority Weighted Minority Oversampling Technique for Imbalanced Data Set Learning",
+    "author": "Barua, S. and Islam, M. M. and Yao, X. and Murase, K.",
+    "year": "2014",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering"
+   },
+   "params": {
+    "proportion": 1.0,
+    "k1": 5,
+    "k2": 5,
+    "k3": 5,
+    "M": 10,
+    "cf_th": 5.0,
+    "cmax": 10.0,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-ndo-sampling",
+   "class": "NDO_sampling",
+   "file": "_ndo_sampling.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "application",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Re-sampling Method for Class Imbalance Learning with Credit Data",
+    "author": "Zhang, L. and Wang, W.",
+    "year": "2011",
+    "booktitle": "2011 International Conference of Information Technology, Computer Engineering and Management Sciences"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "T": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-neater",
+   "class": "NEATER",
+   "file": "_neater.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "borderline",
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "NEATER: Filtering of Over-sampled Data Using Non-cooperative Game Theory",
+    "author": "Almogahed, B. A. and Kakadiaris, I. A.",
+    "year": "2014",
+    "booktitle": "2014 22nd International Conference on Pattern Recognition"
+   },
+   "params": {
+    "proportion": 1.0,
+    "smote_n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "b": 5,
+    "alpha": 0.1,
+    "h": 20,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-nras",
+   "class": "NRAS",
+   "file": "_nras.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "noise_removal",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Noise Reduction A Priori Synthetic Over-Sampling for class imbalanced data sets",
+    "author": "William A. Rivera",
+    "year": "2017",
+    "journal": "Information Sciences"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "t": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-nrsboundary-smote",
+   "class": "NRSBoundary_SMOTE",
+   "file": "_nrsboundary_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Novel Boundary Oversampling Algorithm Based on Neighborhood Rough Set Model: NRSBoundary-SMOTE",
+    "author": "Feng, Hu and Hang, Li",
+    "year": "2013",
+    "journal": "Mathematical Problems in Engineering"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "w": 0.005,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-nt-smote",
+   "class": "NT_SMOTE",
+   "file": "_nt_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "application",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Neighborhood Triangular Synthetic Minority Over-sampling Technique for Imbalanced Prediction on Small Samples of Chinese Tourism and Hospitality Firms",
+    "author": "Xu, Y. H. and Li, H. and Le, L. P. and Tian, X. Y.",
+    "year": "2014",
+    "booktitle": "2014 Seventh International Joint Conference on Computational Sciences and Optimization"
+   },
+   "params": {
+    "proportion": 1.0,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-oups",
+   "class": "OUPS",
+   "file": "_oups.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary"
+   ],
+   "reference": {
+    "title": "A priori synthetic over-sampling methods for increasing classification sensitivity in imbalanced data sets",
+    "author": "William A. Rivera and Petros Xanthopoulos",
+    "year": "2016",
+    "journal": "Expert Systems with Applications"
+   },
+   "params": {
+    "proportion": 1.0,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-pdfos",
+   "class": "PDFOS",
+   "file": "_pdfos.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "density_estimation"
+   ],
+   "reference": {
+    "title": "PDFOS: PDF estimation based over-sampling for imbalanced two-class problems",
+    "author": "Ming Gao and Xia Hong and Sheng Chen and Chris J. Harris and Emad Khalaf",
+    "year": "2014",
+    "journal": "Neurocomputing"
+   },
+   "params": {
+    "proportion": 1.0,
+    "metric_learning": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-prowsyn",
+   "class": "ProWSyn",
+   "file": "_prowsyn.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "ProWSyn: Proximity Weighted Synthetic Oversampling Technique for Imbalanced Data Set Learning",
+    "author": "Barua, Sukarna and Islam, Md. Monirul and Murase, Kazuyuki",
+    "year": "2013",
+    "booktitle": "Advances in Knowledge Discovery and Data Mining"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "L": 5,
+    "theta": 1.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-random-smote",
+   "class": "Random_SMOTE",
+   "file": "_random_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A New Over-Sampling Approach: Random-SMOTE for Learning from Imbalanced Data Sets",
+    "author": "Dong, Yanjie and Wang, Xuehua",
+    "year": "2011",
+    "booktitle": "Knowledge Science, Engineering and Management"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-rose",
+   "class": "ROSE",
+   "file": "_rose.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_componentwise"
+   ],
+   "reference": {
+    "title": "Training and assessing classification rules with imbalanced data",
+    "author": "Menardi, Giovanna and Torelli, Nicola",
+    "year": "2014",
+    "journal": "Data Mining and Knowledge Discovery"
+   },
+   "params": {
+    "proportion": 1.0,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-rwo-sampling",
+   "class": "RWO_sampling",
+   "file": "_rwo_sampling.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "RWO-Sampling: A Random Walk Over-Sampling Approach to Imbalanced Data Classification",
+    "author": "Zhang, Huaxzhang and Li, Mingfang",
+    "year": "2014",
+    "booktitle": "Information Fusion"
+   },
+   "params": {
+    "proportion": 1.0,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-safe-level-smote",
+   "class": "Safe_Level_SMOTE",
+   "file": "_safe_level_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "borderline",
+    "extensive",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Safe-Level-SMOTE: Safe-Level-Synthetic Minority Over-Sampling TEchnique for Handling the Class Imbalanced Problem",
+    "author": "Bunkhumpornpat, Chumphol and Sinapiromsaran, Krung and Lursinsap, Chidchanok",
+    "year": "2009",
+    "booktitle": "Proceedings of the 13th Pacific-Asia Conference on Advances in Knowledge Discovery and Data Mining"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-sdsmote",
+   "class": "SDSMOTE",
+   "file": "_sdsmote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "An Improved SMOTE Imbalanced Data Classification Method Based on Support Degree",
+    "author": "Li, K. and Zhang, W. and Lu, Q. and Fang, X.",
+    "year": "2014",
+    "booktitle": "2014 International Conference on Identification, Information and Knowledge in the Internet of Things"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-selected-smote",
+   "class": "Selected_SMOTE",
+   "file": "_selected_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "SMOTE-Out, SMOTE-Cosine, and Selected-SMOTE: An enhancement strategy to handle imbalance in data level",
+    "author": "Fajri Koto",
+    "year": "2014",
+    "journal": "2014 International Conference on Advanced Computer Science and Information System"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "perc_sign_attr": 0.5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-sl-graph-smote",
+   "class": "SL_graph_SMOTE",
+   "file": "_sl_graph_smote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Safe level graph for synthetic minority over-sampling techniques",
+    "author": "Bunkhumpornpat, Chumpol and Subpaiboonkit, Sitthichoke",
+    "year": "2013",
+    "booktitle": "13th International Symposium on Communications and Information Technologies"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smobd",
+   "class": "SMOBD",
+   "file": "_smobd.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "uses_clustering",
+    "density_based",
+    "extensive",
+    "noise_removal",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Applying Over-sampling Technique Based on Data Density and Cost-sensitive SVM to Imbalanced Learning",
+    "author": "Cao, Q. and Wang, S.",
+    "year": "2011",
+    "booktitle": "2011 International Conference on Information Management, Innovation Management and Industrial Engineering"
+   },
+   "params": {
+    "proportion": 1.0,
+    "eta1": 0.5,
+    "t": 1.8,
+    "min_samples": 5,
+    "nn_params": null,
+    "max_eps": 1.0,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-cosine",
+   "class": "SMOTE_Cosine",
+   "file": "_smote_cosine.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {
+    "title": "SMOTE-Out, SMOTE-Cosine, and Selected-SMOTE: An enhancement strategy to handle imbalance in data level",
+    "author": "Fajri Koto",
+    "year": "2014",
+    "journal": "2014 International Conference on Advanced Computer Science and Information System"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-d",
+   "class": "SMOTE_D",
+   "file": "_smote_d.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "SMOTE-D a Deterministic Version of SMOTE",
+    "author": "Torres, Fredy Rodriguez and Carrasco-Ochoa, Jesus A. and Martinez-Trinidad, Jose Fco.",
+    "year": "2016",
+    "booktitle": "Pattern Recognition"
+   },
+   "params": {
+    "proportion": 1.0,
+    "k": 3,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-enn",
+   "class": "SMOTE_ENN",
+   "file": "_smote_enn.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "noise_removal",
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Study of the Behavior of Several Methods for Balancing Machine Learning Training Data",
+    "author": "Batista, Gustavo E. A. P. A. and Prati, Ronaldo C. and Monard, Maria Carolina",
+    "year": "2004",
+    "journal": "SIGKDD Explor. Newsl."
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-frst-2t",
+   "class": "SMOTE_FRST_2T",
+   "file": "_smote_frst_2t.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "noise_removal",
+    "sample_ordinary",
+    "application",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Fuzzy-rough imbalanced learning for the diagnosis of High Voltage Circuit Breaker maintenance: The SMOTE-FRST-2T algorithm",
+    "author": "Ramentol, E. and Gondres, I. and Lajes, S. and Bello, R. and Caballero,Y. and Cornelis, C. and Herrera, F.",
+    "year": "2016",
+    "journal": "Engineering Applications of Artificial Intelligence"
+   },
+   "params": {
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "gamma_S": 0.7,
+    "gamma_M": 0.03,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-ipf",
+   "class": "SMOTE_IPF",
+   "file": "_smote_ipf.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "uses_classifier",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "SMOTE–IPF: Addressing the noisy and borderline examples problem in imbalanced classification by a re-sampling method with filtering",
+    "author": "José A. Sáez and Julián Luengo and Jerzy Stefanowski and Francisco Herrera",
+    "year": "2015",
+    "journal": "Information Sciences"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_folds": 9,
+    "k": 3,
+    "p": 0.01,
+    "voting": "majority",
+    "classifier": [
+     "sklearn.tree",
+     "DecisionTreeClassifier",
+     {
+      "random_state": 2
+     }
+    ],
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-out",
+   "class": "SMOTE_OUT",
+   "file": "_smote_out.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "SMOTE-Out, SMOTE-Cosine, and Selected-SMOTE: An enhancement strategy to handle imbalance in data level",
+    "author": "Fajri Koto",
+    "year": "2014",
+    "journal": "2014 International Conference on Advanced Computer Science and Information System"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-pso",
+   "class": "SMOTE_PSO",
+   "file": "_smote_pso.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "memetic",
+    "uses_classifier",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "PSO-based method for SVM classification on skewed data sets",
+    "author": "Jair Cervantes and Farid Garcia-Lamont and Lisbeth Rodriguez and Asdrúbal López and José Ruiz Castilla and Adrian Trueba",
+    "year": "2017",
+    "journal": "Neurocomputing"
+   },
+   "params": {
+    "k": 3,
+    "nn_params": null,
+    "eps": 0.01,
+    "n_pop": 10,
+    "w": 1.0,
+    "c1": 2.0,
+    "c2": 2.0,
+    "num_it": 15,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-psobat",
+   "class": "SMOTE_PSOBAT",
+   "file": "_smote_psobat.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "sample_ordinary",
+    "memetic",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Optimizing SMOTE by Metaheuristics with Neural Network and Decision Tree",
+    "author": "Li, J. and Fong, S. and Zhuang, Y.",
+    "year": "2015",
+    "booktitle": "2015 3rd International Symposium on Computational and Business Intelligence (ISCBI)"
+   },
+   "params": {
+    "maxit": 50,
+    "c1": 0.3,
+    "c2": 0.1,
+    "c3": 0.1,
+    "alpha": 0.9,
+    "gamma": 0.9,
+    "method": "bat",
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-rsb",
+   "class": "SMOTE_RSB",
+   "file": "_smote_rsb.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "SMOTE-RSB*: a hybrid preprocessing approach based on oversampling and undersampling for high imbalanced data-sets using SMOTE and rough sets theory",
+    "author": "Ramentol, Enislay and Caballero, Yaile and Bello, Rafael and Herrera, Francisco",
+    "year": "2012",
+    "journal": "Knowledge and Information Systems"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-tomeklinks",
+   "class": "SMOTE_TomekLinks",
+   "file": "_smote_tomeklinks.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "sample_ordinary",
+    "noise_removal",
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Study of the Behavior of Several Methods for Balancing Machine Learning Training Data",
+    "author": "Batista, Gustavo E. A. P. A. and Prati, Ronaldo C. and Monard, Maria Carolina",
+    "year": "2004",
+    "journal": "SIGKDD Explor. Newsl."
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-sn-smote",
+   "class": "SN_SMOTE",
+   "file": "_sn_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Surrounding neighborhood-based SMOTE for learning from imbalanced data sets",
+    "author": "Garcia, V. and Sanchez, J. S. and Martin-Felez, R. and Mollineda, R. A.",
+    "year": "2012",
+    "journal": "Progress in Artificial Intelligence"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-soi-cj",
+   "class": "SOI_CJ",
+   "file": "_soi_cj.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Synthetic Oversampling of Instances Using Clustering",
+    "author": "Sánchez, Atlántida I. and Morales, Eduardo and Gonzalez, Jesus",
+    "year": "2013",
+    "booktitle": "International Journal of Artificial Intelligence Tools"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "method": "jittering",
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-somo",
+   "class": "SOMO",
+   "file": "_somo.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Self-Organizing Map Oversampling (SOMO) for imbalanced data set learning",
+    "author": "Georgios Douzas and Fernando Bacao",
+    "year": "2017",
+    "journal": "Expert Systems with Applications"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_grid": 10,
+    "sigma": 0.2,
+    "learning_rate": 0.5,
+    "n_iter": 100,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": [
+    "minisom"
+   ]
+  },
+  {
+   "key": "sv-sso",
+   "class": "SSO",
+   "file": "_sso.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "uses_classifier",
+    "uses_clustering",
+    "density_based",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Stochastic Sensitivity Oversampling Technique for Imbalanced Data",
+    "author": "Rong, Tongwen and Gong, Huachang and Ng, Wing W. Y.",
+    "year": "2014",
+    "booktitle": "Machine Learning and Cybernetics"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "h": 10,
+    "n_iter": 5,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-stefanowski",
+   "class": "Stefanowski",
+   "file": "_stefanowski.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "noise_removal",
+    "sample_copy",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Selective Pre-processing of Imbalanced Data for Improving Classification Performance",
+    "author": "Stefanowski, Jerzy and Wilk, Szymon",
+    "year": "2008",
+    "booktitle": "Proceedings of the 10th International Conference on Data Warehousing and Knowledge Discovery"
+   },
+   "params": {
+    "strategy": "weak_amp",
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-sundo",
+   "class": "SUNDO",
+   "file": "_sundo.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "changes_majority",
+    "application",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Novel resampling method for the classification of imbalanced datasets for industrial and other real-world problems",
+    "author": "Cateni, S. and Colla, V. and Vannucci, M.",
+    "year": "2011",
+    "booktitle": "2011 11th International Conference on Intelligent Systems Design and Applications"
+   },
+   "params": {
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-supervised-smote",
+   "class": "Supervised_SMOTE",
+   "file": "_supervised_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary",
+    "uses_classifier",
+    "application"
+   ],
+   "reference": {
+    "title": "A New Supervised Over-Sampling Algorithm with Application to Protein-Nucleotide Binding Residue Prediction",
+    "author": "Hu, Jun AND He, Xue AND Yu, Dong-Jun AND Yang, Xi-Bei AND Yang, Jing-Yu AND Shen, Hong-Bin",
+    "year": "2014",
+    "journal": "PLOS ONE"
+   },
+   "params": {
+    "proportion": 1.0,
+    "th_lower": 0.5,
+    "th_upper": 1.0,
+    "classifier": [
+     "sklearn.ensemble",
+     "RandomForestClassifier",
+     {
+      "n_estimators": 50,
+      "n_jobs": 1,
+      "random_state": 5
+     }
+    ],
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-svm-balance",
+   "class": "SVM_balance",
+   "file": "_svm_balance.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "uses_classifier",
+    "changes_majority",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Preprocessing Unbalanced Data Using Support Vector Machine",
+    "author": "Farquad, M.A.H. and Bose, Indranil",
+    "year": "2012",
+    "journal": "Decis. Support Syst."
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-symprod",
+   "class": "SYMPROD",
+   "file": "_symprod.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "noise_removal",
+    "density_based",
+    "sample_componentwise",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Synthetic Minority Based on Probabilistic Distribution (SyMProD) Oversampling for Imbalanced Datasets",
+    "author": "Kunakorntum, Intouch and Hinthong, Woranich and Phunchongharn, Phond",
+    "year": "2020",
+    "journal": "IEEE Access"
+   },
+   "params": {
+    "proportion": 1.0,
+    "std_outliers": 3,
+    "k_neighbors": 7,
+    "m_neighbors": 7,
+    "cutoff_threshold": 1.25,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-trim-smote",
+   "class": "TRIM_SMOTE",
+   "file": "_trim_smote.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "extensive",
+    "uses_clustering",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A Pruning-Based Approach for Searching Precise and Generalized Region for Synthetic Minority Over-Sampling",
+    "author": "Puntumapon, Kamthorn and Waiyamai, Kitsana",
+    "year": "2012",
+    "booktitle": "Advances in Knowledge Discovery and Data Mining"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "min_precision": 0.3,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-v-synth",
+   "class": "V_SYNTH",
+   "file": "_v_synth.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "sample_ordinary"
+   ],
+   "reference": {
+    "title": "Using Voronoi Diagrams to Improve Classification Performances when Modeling Imbalanced Datasets",
+    "author": "Young,Ii, William A. and Nykl, Scott L. and Weckman, Gary R. and Chelberg, David M.",
+    "year": "2015",
+    "journal": "Neural Comput. Appl."
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_components": 3,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-vis-rst",
+   "class": "VIS_RST",
+   "file": "_vis_rst.py",
+   "bases": [
+    "OverSamplingSimplex"
+   ],
+   "categories": [
+    "changes_majority",
+    "noise_removal",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "Imbalanced Data Classification: A Novel Re-sampling Approach Combining Versatile Improved SMOTE and Rough Sets",
+    "author": "Borowska, Katarzyna and Stepaniuk, Jaroslaw",
+    "year": "2016",
+    "booktitle": "Computer Information Systems and Industrial Management"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "ss_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-msmote",
+   "class": "MSMOTE",
+   "file": "_msmote.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive",
+    "noise_removal",
+    "borderline",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "MSMOTE: Improving Classification Performance When Training Data is Imbalanced",
+    "author": "Hu, Shengguo and Liang, Yanfeng and Ma, Lintao and He, Ying",
+    "year": "2009",
+    "booktitle": "Proceedings of the 2009 Second International Workshop on Computer Science and Engineering - Volume 02"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_neighbors": 5,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smote-amsr",
+   "class": "SMOTE_AMSR",
+   "file": "_smote_amsr.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "extensive"
+   ],
+   "reference": {},
+   "params": {
+    "proportion": 1.0,
+    "topology": "mesh",
+    "random_state": null
+   },
+   "optional_deps": []
+  },
+  {
+   "key": "sv-smotewb",
+   "class": "SMOTEWB",
+   "file": "_smotewb.py",
+   "bases": [
+    "OverSampling"
+   ],
+   "categories": [
+    "noise_removal",
+    "uses_classifier",
+    "sample_ordinary",
+    "extensive",
+    "metric_learning"
+   ],
+   "reference": {
+    "title": "A novel SMOTE-based resampling technique trough noise detection and the boosting procedure",
+    "year": "2022",
+    "journal": "Expert Systems with Applications"
+   },
+   "params": {
+    "proportion": 1.0,
+    "n_iters": 100,
+    "max_depth": 30,
+    "nn_params": null,
+    "n_jobs": 1,
+    "random_state": null
+   },
+   "optional_deps": []
+  }
+ ]
+}

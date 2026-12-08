@@ -1,0 +1,5 @@
+{# With ASSISTANT_ENABLED=0 it hides every chat and every link to the chat; the elements stay in the DOM, so the page scripts do not break. #}
+{% if not assistant_enabled %}<style>
+#assistant, #as-open, #ac-panel, #tray-copilot, #f-advise, section.console, aside.assistant, .ai-only,
+a[href="/copilot"], a[href="/assistant"] { display: none !important; }
+</style>{% endif %}

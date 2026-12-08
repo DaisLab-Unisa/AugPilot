@@ -1,0 +1,2 @@
+minisom==2.3.6
+metric-learn==0.7.0

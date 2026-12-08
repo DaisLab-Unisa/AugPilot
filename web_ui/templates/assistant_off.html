@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant switched off</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='site/pages.css') }}">
+</head>
+<body>
+{% include '_sitenav.html' %}
+<main id="main" style="max-width:640px;margin:48px auto;padding:0 20px">
+  <h1>The assistant is switched off</h1>
+  <p>This installation runs without the language-model assistant (<code>ASSISTANT_ENABLED=0</code>). Everything else works the same:
+  the Guided path ranks algorithms from the measured results and explains each ranking, the Catalog and the Benchmarking page show the
+  benchmark, and runs are started from the Guided path.</p>
+  <p>To switch the assistant on, unset <code>ASSISTANT_ENABLED</code> (or set it to <code>1</code>), install <a href="https://ollama.com">Ollama</a>
+  with a model such as <code>gpt-oss:20b</code> or <code>gpt-oss:120b</code>, and restart the interface. See the README.</p>
+  <p><a href="/guided">Open the Guided path</a> &middot; <a href="/">Home</a></p>
+</main>
+</body>
+</html>

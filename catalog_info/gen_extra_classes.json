@@ -1,0 +1,174 @@
+{
+ "source": "Probe on alienware, bench/scouting/T2_probe_report.md (25-11-2026); references checked on arXiv, DOI and publisher pages",
+ "excluded": [
+  {
+   "key": "synthcity RTVAE",
+   "reason": "degenerate output on 3 of 4 probe datasets in 3 configurations"
+  },
+  {
+   "key": "synthcity DECAF",
+   "reason": "slow (up to 1000 s on 1500 rows) and its fair variant gave rows of one class or timed out"
+  },
+  {
+   "key": "dpmm MST/AIM",
+   "reason": "needs a separate Python 3.11 environment; duplicate of the DP family already represented by PrivBayes"
+  }
+ ],
+ "count": 7,
+ "algorithms": [
+  {
+   "key": "gx-tabfairgdt",
+   "class": "TabFairGDT",
+   "reference": {
+    "title": "TABFAIRGDT: A Fast Fair Tabular Data Generator using Autoregressive Decision Trees",
+    "author": "E. Panagiotou, B. Ronval, A. Roy, L. Bothmann, B. Bischl, S. Nijssen, E. Ntoutsi",
+    "year": "2025",
+    "journal": "IEEE ICDM 2025 (arXiv 2509.19927)"
+   },
+   "categories": [
+    "fairness",
+    "autoregressive trees"
+   ],
+   "package": "tabfairgdt 0.1.1",
+   "source": "https://github.com/Panagiotou/TABFAIRGDT",
+   "license": "MIT (text in the GitHub repository; the PyPI wheel has no LICENSE file)",
+   "env": "tabular + gen_extra_pkgs",
+   "optional_deps": [
+    "scikit-learn>=1.6.1"
+   ],
+   "notes": "Needs a binary target and a binary protected attribute; no dataset of the benchmark has a real one, so the first binary column (or a median split of the first feature) is used and declared in method_used."
+  },
+  {
+   "key": "gx-arf",
+   "class": "ARF",
+   "reference": {
+    "title": "Adversarial random forests for density estimation and generative modeling",
+    "author": "D. S. Watson, K. Blesch, J. Kapar, M. N. Wright",
+    "year": "2023",
+    "journal": "AISTATS 2023 (arXiv 2205.09435)"
+   },
+   "categories": [
+    "tree-based",
+    "density estimation"
+   ],
+   "package": "arfpy 0.1.1",
+   "source": "https://github.com/bips-hb/arfpy",
+   "license": "MIT",
+   "env": "tabular + gen_extra_pkgs",
+   "optional_deps": [],
+   "notes": "No class-conditional sampling: the class is generated as one more column."
+  },
+  {
+   "key": "gx-forestdiffusion",
+   "class": "ForestDiffusion (Forest-Flow)",
+   "reference": {
+    "title": "Generating and Imputing Tabular Data via Diffusion and Flow-based Gradient-Boosted Trees",
+    "author": "A. Jolicoeur-Martineau, K. Fatras, T. Kachman",
+    "year": "2024",
+    "journal": "AISTATS 2024 (arXiv 2309.09968)"
+   },
+   "categories": [
+    "tree-based",
+    "diffusion",
+    "flow matching"
+   ],
+   "package": "ForestDiffusion 1.0.6",
+   "source": "https://github.com/SamsungSAILMontreal/ForestDiffusion",
+   "license": "MIT (LICENSE.txt in the PyPI wheel; the repository root has none and vendors other projects: use the wheel)",
+   "env": "tabular + gen_extra_pkgs",
+   "optional_deps": [
+    "xgboost"
+   ],
+   "notes": "Class-conditional through label_y; CPU, memory grows with n_jobs and duplicate_K."
+  },
+  {
+   "key": "gx-nflow",
+   "class": "NFlow (neural spline flows)",
+   "reference": {
+    "title": "Neural Spline Flows",
+    "author": "C. Durkan, A. Bekasov, I. Murray, G. Papamakarios",
+    "year": "2019",
+    "journal": "NeurIPS 2019 (arXiv 1906.04032)"
+   },
+   "categories": [
+    "normalizing flow"
+   ],
+   "package": "synthcity 0.2.12 (plugin nflow, library nflows)",
+   "source": "https://github.com/vanderschaarlab/synthcity",
+   "license": "Apache-2.0",
+   "env": "gen_extra",
+   "optional_deps": [
+    "opacus==1.4.1",
+    "torch<2.3"
+   ],
+   "notes": "Runs in the dedicated environment envs/gen_extra (CPU torch 2.2.2)."
+  },
+  {
+   "key": "gx-adsgan",
+   "class": "ADS-GAN",
+   "reference": {
+    "title": "Anonymization Through Data Synthesis Using Generative Adversarial Networks (ADS-GAN)",
+    "author": "J. Yoon, L. N. Drumright, M. van der Schaar",
+    "year": "2020",
+    "journal": "IEEE Journal of Biomedical and Health Informatics (DOI 10.1109/JBHI.2020.2980262)"
+   },
+   "categories": [
+    "GAN",
+    "privacy"
+   ],
+   "package": "synthcity 0.2.12 (plugin adsgan)",
+   "source": "https://github.com/vanderschaarlab/synthcity",
+   "license": "Apache-2.0",
+   "env": "gen_extra",
+   "optional_deps": [
+    "opacus==1.4.1",
+    "torch<2.3"
+   ],
+   "notes": "Conditional GAN that minimises identifiability; no formal differential-privacy guarantee."
+  },
+  {
+   "key": "gx-bayesnet",
+   "class": "Bayesian network (pgmpy)",
+   "reference": {
+    "title": "pgmpy: Probabilistic graphical models using Python",
+    "author": "A. Ankan, A. Panda",
+    "year": "n/a",
+    "journal": "as cited in the synthcity plugin docstring; venue not verified"
+   },
+   "categories": [
+    "probabilistic graphical model"
+   ],
+   "package": "synthcity 0.2.12 (plugin bayesian_network, pgmpy<1.0)",
+   "source": "https://github.com/vanderschaarlab/synthcity",
+   "license": "Apache-2.0",
+   "env": "gen_extra",
+   "optional_deps": [
+    "pgmpy<1.0"
+   ],
+   "notes": "Structure learning plus ancestral sampling; numeric columns are discretised internally; constant columns are removed before the fit and restored after."
+  },
+  {
+   "key": "gx-privbayes",
+   "class": "PrivBayes",
+   "reference": {
+    "title": "PrivBayes: Private Data Release via Bayesian Networks",
+    "author": "J. Zhang, G. Cormode, C. M. Procopiuc, D. Srivastava, X. Xiao",
+    "year": "2017",
+    "journal": "ACM Transactions on Database Systems 42(4), article 25 (DOI 10.1145/3134428)"
+   },
+   "categories": [
+    "differential privacy",
+    "Bayesian network"
+   ],
+   "package": "synthcity 0.2.12 (plugin privbayes)",
+   "source": "https://github.com/vanderschaarlab/synthcity",
+   "license": "Apache-2.0",
+   "env": "gen_extra",
+   "optional_deps": [
+    "opacus==1.4.1",
+    "torch<2.3"
+   ],
+   "notes": "The single differentially private baseline (epsilon 1.0, library defaults); lower fidelity is expected; memory grows with the number of columns (35.8 GB on 16 columns in the probe)."
+  }
+ ]
+}
